@@ -1,0 +1,14 @@
+{
+  "services": [
+    {
+      "name": "web-server",
+      "start_command": "simulate start web-server",
+      "stop_command": "simulate stop web-server"
+    },
+    {
+      "name": "database",
+      "start_command": "simulate start database",
+      "stop_command": "simulate stop database"
+    }
+  ]
+}

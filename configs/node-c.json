@@ -1,0 +1,17 @@
+{
+  "node_id": "node-c",
+  "host": "127.0.0.1",
+  "port": 5003,
+  "neighbors": [
+    {
+      "node_id": "node-a",
+      "host": "127.0.0.1",
+      "port": 5001
+    },
+    {
+      "node_id": "node-b",
+      "host": "127.0.0.1",
+      "port": 5002
+    }
+  ]
+}

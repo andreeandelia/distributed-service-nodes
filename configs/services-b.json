@@ -1,0 +1,16 @@
+{
+  "services": [
+    {
+      "name": "auth-service",
+      "start_command": "simulate start auth-service",
+      "stop_command": "simulate stop auth-service",
+      "initial_state": "stopped"
+    },
+    {
+      "name": "file-service",
+      "start_command": "simulate start file-service",
+      "stop_command": "simulate stop file-service",
+      "initial_state": "stopped"
+    }
+  ]
+}

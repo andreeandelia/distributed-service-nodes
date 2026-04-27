@@ -1,0 +1,16 @@
+{
+  "services": [
+    {
+      "name": "cache",
+      "start_command": "simulate start cache",
+      "stop_command": "simulate stop cache",
+      "initial_state": "stopped"
+    },
+    {
+      "name": "logger",
+      "start_command": "simulate start logger",
+      "stop_command": "simulate stop logger",
+      "initial_state": "stopped"
+    }
+  ]
+}

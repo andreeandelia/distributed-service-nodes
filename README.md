@@ -46,6 +46,8 @@ distributed-service-nodes/
 │   └── service_manager.py
 ├── .gitignore
 ├── README.md
+├── start.bat
+├── stop.bat
 ```
 
 ## Rulare
